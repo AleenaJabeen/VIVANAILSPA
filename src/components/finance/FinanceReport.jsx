@@ -1,0 +1,93 @@
+import React, { useState } from "react";
+import { searchBtn } from "../../assets";
+
+const financeReports = [
+  {
+    id: 1,
+    name: "John",
+    service: "Nail Paint Set",
+    branch: "Canada",
+    appointment: "Canada",
+    totalPayment: 40,
+    advancePayment: 20,
+    date: "12/02/25",
+  },
+  {
+    id: 2,
+    name: "Selena",
+    service: "Natural Nail",
+    branch: "Australia",
+    appointment: "Australia",
+    totalPayment: 40,
+    advancePayment: 20,
+    date: "12/02/25",
+  },
+];
+
+export default function FinanceReport() {
+  const [search, setSearch] = useState("");
+
+  const filteredReports = financeReports.filter(
+    (report) =>
+      report.name.toLowerCase().includes(search.toLowerCase()) ||
+      report.service.toLowerCase().includes(search.toLowerCase())
+  );
+
+  return (
+    <div className="font-[Poppins] p-6">
+      <h1 className="text-2xl text-[#000000] font-semibold mb-6">Finance</h1>
+      <div className="border border-[#B6163A] rounded-[10px]">
+        <div className="flex justify-between items-center mb-4 p-4 px-6">
+          <h2 className="text-lg font-medium text-[#000000]">Finance Report</h2>
+          <div className="flex items-center bg-[#B6163A] py-1 rounded-[5px] px-3">
+            <img src={searchBtn} alt="Saerch Icon" />
+          <input
+            type="text"
+            placeholder="Ex : type by name"
+            value={search}
+            onChange={(e) => setSearch(e.target.value)}
+            className="px-3 text-[#FFFFFF] text-base py-2 w-64 focus:outline-none"
+          />
+          </div>
+        </div>
+
+        <table className="w-full border-collapse text-left mb-12">
+          <thead className="px-4">
+            <tr className="bg-[#B6163A26] px-4 text-sm text-semibold text-[#000000]">
+              <th className="px-8 py-4">SL</th>
+              <th className="p-4">NAME</th>
+              <th className="px-3 py-4">SERVICE</th>
+              <th className="p-4">BRANCH NO.</th>
+              <th className="p-4">APPOINTMENT</th>
+              <th className="p-4 ">TOTAL PAYMENT</th>
+              <th className="p-4 ">ADVANCE PAYMENT</th>
+              <th className="p-4 ">DATE</th>
+            </tr>
+          </thead>
+          <tbody>
+            {filteredReports.map((report, index) => (
+              <tr key={report.id} className="text-sm">
+                <td className="px-8 py-4 font-sembold">{index + 1}</td>
+                <td className="p-4 font-normal">{report.name}</td>
+                <td className="p-3 py-4 font-normal">{report.service}</td>
+                <td className="p-4 font-normal">{report.branch}</td>
+                <td className="p-4 font-normal">{report.appointment}</td>
+                <td className="p-4">
+                  <span className="bg-[#B6163A26] text-[#B6163A]  px-12 py-2 rounded-[100px]  font-medium">
+                    ${report.totalPayment}
+                  </span>
+                </td>
+                <td className="p-4">
+                  <span className="bg-[#B6163A26] text-[#B6163A]  px-12 py-2 rounded-[100px]  font-medium">
+                    ${report.advancePayment}
+                  </span>
+                </td>
+                <td className="p-2">{report.date}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  );
+}
