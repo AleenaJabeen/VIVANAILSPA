@@ -55,7 +55,7 @@ function LoginForm() {
             onBlur={() => setFocusedField("")}
             onChange={(e) => setEmail(e.target.value)}
             placeholder=" "
-            className={`peer w-full border rounded-lg pl-10 pr-3 pt-5 pb-2 text-base focus:outline-none 
+            className={`peer w-full border rounded-lg pl-10 pr-3 pt-5 pb-2 text-[#00000099] text-base focus:outline-none 
               ${errors.email ? "border-red-500" : "border-[#D1D1D1] focus:border-[#B6163A]"}`}
           />
           <label
@@ -88,7 +88,7 @@ function LoginForm() {
             onBlur={() => setFocusedField("")}
             onChange={(e) => setPassword(e.target.value)}
             placeholder=" "
-            className={`peer w-full border rounded-lg pl-10 pr-3 pt-5 pb-2 text-base focus:outline-none 
+            className={`peer w-full border rounded-lg pl-10 text-[#00000099] pr-3 pt-5 pb-2 text-base focus:outline-none 
               ${errors.password ? "border-red-500" : "border-[#D1D1D1] focus:border-[#B6163A]"}`}
           />
           <label
