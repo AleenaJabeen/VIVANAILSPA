@@ -36,7 +36,7 @@ function RewardsWrapper() {
 
   return (
     <>
-      <div className='grid grid-cols-4 gap-0 py-14'>
+      <div className='grid  lg:grid-cols-3 xl:grid-cols-4 md:grid-cols-2 grid-cols-1 gap-0 py-14'>
         {rewards.map((reward) => (
           <RewardCard
             key={reward.id}

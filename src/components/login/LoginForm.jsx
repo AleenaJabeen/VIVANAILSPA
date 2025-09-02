@@ -35,7 +35,7 @@ function LoginForm() {
       {/* Logo & Heading */}
       <div className="flex flex-col justify-center items-center gap-2 my-6">
         <img src={logo1} alt="Logo" />
-        <p className="text-lg text-[#0C0C0C99] font-normal mt-6">
+        <p className="text-lg text-[#0C0C0C99] font-normal mt-6  text-center">
           Managing made delightful. Login now to experience it.
         </p>
       </div>

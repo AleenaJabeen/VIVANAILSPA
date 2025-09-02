@@ -87,7 +87,7 @@ export default function UsersTable() {
 
         {/* Sort Dropdown */}
         <div className="font-[Poppins] flex items-center space-x-2 text-sm">
-          <span className="text-[#7E7E7E]">Sort by :</span>
+          <span className="text-[#7E7E7E] text-nowrap">Sort by :</span>
           <select
             value={sortOrder}
             onChange={(e) => setSortOrder(e.target.value)}
@@ -104,9 +104,9 @@ export default function UsersTable() {
       </div>
 
       {/* Table */}
-      <div className="overflow-x-auto">
+      <div className="overflow-x-scroll no-scrollbar">
         <table className="w-full text-sm text-left border-collapse">
-          <thead className="border-b border-[#EEEEEE] font-[Inter] font-medium text-[#B5B7C0]">
+          <thead className="border-b text-nowrap border-[#EEEEEE] font-[Inter] font-medium text-[#B5B7C0]">
             <tr>
               <th className="py-5 px-4"># ID</th>
               <th className="py-5 px-4">Customer Name</th>
@@ -117,7 +117,7 @@ export default function UsersTable() {
           </thead>
           <tbody>
             {paginatedUsers.map((user) => (
-              <tr key={user.id} className="font-[Inter] border-b border-[#EEEEEE] hover:bg-gray-50 text-[#6C6F77] font-medium">
+              <tr key={user.id} className="font-[Inter] text-nowrap border-b border-[#EEEEEE] hover:bg-gray-50 text-[#6C6F77] font-medium">
                 <td className="py-6 px-4"># {user.id}</td>
                 <td className="py-6 px-4">{user.name}</td>
                 <td className="py-6 px-4">{user.birthDate}</td>

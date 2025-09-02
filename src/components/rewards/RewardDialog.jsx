@@ -30,7 +30,7 @@ function RewardDialog({ open, reward, onClose, onSave }) {
 
   return (
     <div className="font-[Inter] fixed inset-0 z-50 flex items-center justify-center bg-[#1F1F1F70] bg-opacity-80">
-      <div className="bg-white max-w-[848px] w-[50vw] h-[60vh] rounded-[10px] p-[35px] shadow-xl relative flex flex-col overflow-y-scroll no-scrollbar">
+      <div className="bg-white max-w-[848px] lg:w-[50vw] md:[70vw] h-[60vh] rounded-[10px] p-[35px] shadow-xl relative flex flex-col overflow-y-scroll no-scrollbar">
         
         {/* Close Button */}
         <button
@@ -51,7 +51,7 @@ function RewardDialog({ open, reward, onClose, onSave }) {
             
             {/* Left Text Section (Editable) */}
             <div className="flex flex-col justify-center w-3/4 gap-4 text-sm font-medium text-[#505050]">
-              <div className="flex items-center justify-center">
+              <div className="flex items-center justify-center flex-wrap">
                 <label className="w-full">
                   Reward Name:
                   <input
@@ -59,11 +59,11 @@ function RewardDialog({ open, reward, onClose, onSave }) {
                     name="rewardName"
                     value={formData.rewardName}
                     onChange={handleChange}
-                    className="p-1 focus:outline-none"
+                    className="lg:p-1 p-0 focus:outline-none"
                   />
                 </label>
               </div>
-              <div className="flex items-center justify-between">
+              <div className="flex items-center justify-between flex-wrap">
                 <label className="w-full">
                   Points Need:
                   <input
@@ -71,7 +71,7 @@ function RewardDialog({ open, reward, onClose, onSave }) {
                     name="rewardPoints"
                     value={formData.rewardPoints}
                     onChange={handleChange}
-                    className="ml-2 p-1 w-1/4 focus:outline-none"
+                    className="lg:ml-2 ml-0 lg:p-1 p-0 w-1/4 focus:outline-none"
                   />
                 </label>
               </div>
@@ -79,7 +79,7 @@ function RewardDialog({ open, reward, onClose, onSave }) {
 
             {/* Right Image Section */}
             <div className="w-[30%] flex justify-center items-center">
-              <div className="w-full bg-[#B6163A] h-[100px] p-2 relative rounded-sm flex justify-center items-center">
+              <div className="w-full bg-[#B6163A] lg:h-[100px] md:h-[55px] h-[45px] p-2 relative rounded-sm flex justify-center items-center">
                 <img
                   src={rewardIcon}
                   alt="Reward"

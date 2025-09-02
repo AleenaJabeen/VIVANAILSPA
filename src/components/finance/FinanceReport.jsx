@@ -51,17 +51,17 @@ export default function FinanceReport() {
           </div>
         </div>
 
-        <table className="w-full border-collapse text-left mb-12">
-          <thead className="px-4">
+        <table className="w-full border-collapse text-left mb-12 overflow-x-scroll no-scrollbar">
+          <thead className="xl:px-4 px-2">
             <tr className="bg-[#B6163A26] px-4 text-sm text-semibold text-[#000000]">
-              <th className="px-8 py-4">SL</th>
-              <th className="p-4">NAME</th>
-              <th className="px-3 py-4">SERVICE</th>
-              <th className="p-4">BRANCH NO.</th>
-              <th className="p-4">APPOINTMENT</th>
-              <th className="p-4 ">TOTAL PAYMENT</th>
-              <th className="p-4 ">ADVANCE PAYMENT</th>
-              <th className="p-4 ">DATE</th>
+              <th className="lg:px-8 py-4 px-2">SL</th>
+              <th className="xl:p-4  py-4 px-2">NAME</th>
+              <th className="xl:px-3 px-2 py-4">SERVICE</th>
+              <th className="xl:p-4 py-4 px-2">BRANCH NO.</th>
+              <th className="xl:p-4 px-2 py-4">APPOINTMENT</th>
+              <th className="xl:p-4 px-2 py-4">TOTAL PAYMENT</th>
+              <th className="xl:p-4 px-2 py-4 ">ADVANCE PAYMENT</th>
+              <th className="xl:p-4 px-2 py-4 ">DATE</th>
             </tr>
           </thead>
           <tbody>

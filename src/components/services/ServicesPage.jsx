@@ -86,7 +86,7 @@ export default function ServicesPage() {
   return (
     <div className="relative p-6 bg-gray-50 min-h-screen">
       {/* Header */}
-      <div className="absolute mb-6 right-6">
+      <div className="absolute mb-8 top-25 lg:top-4 right-6">
         <button
           onClick={() => {
             setEditingService(null);
@@ -109,7 +109,7 @@ export default function ServicesPage() {
           </h2>
 
           {/* Service Details Cards */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-3 gap-6">
             {mainService.servicesDetails.map((detail, idx) => (
               <ServiceCard
                 key={idx}

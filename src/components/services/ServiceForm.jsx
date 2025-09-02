@@ -73,8 +73,8 @@ export default function ServiceForm({ onSave, onClose }) {
         </div>
 
         {/* Service Info + Image Upload */}
-        <div className="flex  items-center gap-12">
-          <div className="w-1/2 space-y-4 font-[Poppins]">
+        <div className="flex grid grid-cols-1 xl:grid-cols-2  items-center gap-12">
+          <div className=" space-y-4 font-[Poppins]">
             <div>
               <label className="block text-xl font-medium text-[#000000B2] mb-2">
                 Service Name :
@@ -148,7 +148,7 @@ export default function ServiceForm({ onSave, onClose }) {
           </div>
 
           {/* Cover Image */}
-     <div className="w-1/2 relative flex flex-col h-[269px] items-center border-[#A8A8A899] border rounded-[33px] p-4">
+     <div className=" relative flex flex-col h-[269px] items-center border-[#A8A8A899] border rounded-[33px] p-4">
   {formData.coverImage ? (
     <img
       src={formData.coverImage}
@@ -201,7 +201,7 @@ export default function ServiceForm({ onSave, onClose }) {
 
         {/* Service Details Section */}
         <div className="mt-12">
-          <div className="flex justify-between items-center mb-8 font-[Poppins]">
+          <div className="flex justify-between items-center flex-wrap mb-8 font-[Poppins]">
             <div>
               <h3 className="font-semibold text-2xl text-[#000000]">Add Service Details</h3>
               <p className="text-xl text-[#000000B2] font-medium">

@@ -121,7 +121,7 @@ function Specialists() {
   return (
     <div className="py-3 px-6">
       <div className="flex justify-between items-center">
-        <h2 className="font-semibold text-2xl text-[#000000] font-[Poppins]">
+        <h2 className="font-semibold text-2xl text-[#000000] font-[Poppins] text-nowrap">
           Specialists ({filteredSpecialists.length})
         </h2>
         <div className="flex gap-4 items-center">
@@ -147,7 +147,7 @@ function Specialists() {
               setSelectedSpecialist(null); // reset for adding
               setOpenDialog(true);
             }}
-            className="cursor-pointer flex gap-2 items-center rounded-md text-[#FFFFFF] font-[DM_Sans] text-[21px] font-normal bg-[#B6163A] p-2"
+            className="text-nowrap cursor-pointer flex gap-2 items-center rounded-md text-[#FFFFFF] font-[DM_Sans] text-[21px] font-normal bg-[#B6163A] p-2"
           >
             Add New Employee <img src={addIcon} alt="Add Icon" />
           </button>

@@ -5,7 +5,7 @@ function AppointmentDialog({ open, appointment, onClose }) {
   if (!open) return null;
   return (
     <div className="font-[Inter] fixed inset-0 z-50 flex items-center justify-center bg-[#1F1F1F70] bg-opacity-80">
-      <div className="bg-white max-w-[848px] w-[50vw] h-[70vh] rounded-[10px] p-[35px] shadow-xl relative flex flex-col overflow-y-scroll no-scrollbar">
+      <div className="bg-white max-w-[848px] lg:w-[50vw] md:[75vw] w-[85vw] h-[70vh] rounded-[10px] p-[35px] shadow-xl relative flex flex-col overflow-y-scroll no-scrollbar">
         {/* Close Button */}
         <button
           onClick={onClose}
