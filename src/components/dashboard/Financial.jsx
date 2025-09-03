@@ -3,7 +3,7 @@ import FinancialChart from './FinancialChart'
 
 function Financial() {
   return (
-    <div className='px-2 py-4 w-[50%]'>
+    <div className='px-2 py-4'>
               <h2 className="font-semibold font-[Poppins] text-2xl text-[#000000] py-6">Financial</h2>
               <div className='max-w-[324px] flex flex-col my-2 border-[0.5px] border-[#00000026] rounded-lg py-6 px-4'>
               <FinancialChart/>

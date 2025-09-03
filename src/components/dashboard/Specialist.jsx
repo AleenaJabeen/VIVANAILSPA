@@ -31,7 +31,7 @@ function Specialist() {
   ];
 
   return (
-    <div className="px-2 py-4 w-[50%]">
+    <div className="px-2 py-4">
       <h2 className="font-semibold font-[Poppins] text-2xl text-[#000000] py-6">Specialists</h2>
       <div className="w-full flex flex-col gap-4 my-2 border-[0.5px] border-[#00000026] rounded-lg  p-4">
         {specialists.map((specialist) => {

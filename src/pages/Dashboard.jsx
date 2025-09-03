@@ -1,4 +1,3 @@
-import React from 'react'
 import Features from '../components/dashboard/Features'
 import Specialist from '../components/dashboard/Specialist'
 import OverallAppointments from '../components/dashboard/OverallAppointments'
@@ -7,18 +6,25 @@ import UpcomingAppointments from '../components/dashboard/UpcomingAppointments'
 
 function Dashboard() {
   return (
-    <div className='py-8 px-8 flex gap-4'>
-      <div className='w-[65%]'>
-  <Features/>
-  <OverallAppointments/>
-  <div className='w-full flex justify-between gap-2 items-stretch'>
-  <Specialist/>
-  <Financial/>
-  </div>
-  </div>
-  <div className='w-[34%]'>
-    <UpcomingAppointments/>
-  </div>
+    <div className="py-8 px-8 grid gap-4 
+      grid-cols-1 
+      lg:grid-cols-3
+      auto-rows-max"
+    >
+      {/* Main Content (Features + Appointments + Specialist/Financial) */}
+      <div className="lg:col-span-2 flex flex-col gap-4">
+        <Features />
+        <OverallAppointments />
+        <div className="w-full grid grid-cols-1 lg:grid-cols-2 gap-4">
+          <Specialist />
+          <Financial />
+        </div>
+      </div>
+
+      {/* Sidebar (Upcoming Appointments) */}
+      <div className="lg:col-span-1">
+        <UpcomingAppointments />
+      </div>
     </div>
   )
 }

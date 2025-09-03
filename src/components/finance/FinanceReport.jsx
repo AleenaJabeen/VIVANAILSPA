@@ -37,8 +37,8 @@ export default function FinanceReport() {
     <div className="font-[Poppins] p-6">
       <h1 className="text-2xl text-[#000000] font-semibold mb-6">Finance</h1>
       <div className="border border-[#B6163A] rounded-[10px]">
-        <div className="flex justify-between items-center mb-4 p-4 px-6">
-          <h2 className="text-lg font-medium text-[#000000]">Finance Report</h2>
+        <div className="flex justify-between items-center mb-4 p-4 md:px-6 px-4">
+          <h2 className="text-lg font-medium text-[#000000] text-nowrap">Finance Report</h2>
           <div className="flex items-center bg-[#B6163A] py-1 rounded-[5px] px-3">
             <img src={searchBtn} alt="Saerch Icon" />
           <input
@@ -46,14 +46,14 @@ export default function FinanceReport() {
             placeholder="Ex : type by name"
             value={search}
             onChange={(e) => setSearch(e.target.value)}
-            className="px-3 text-[#FFFFFF] text-base py-2 w-64 focus:outline-none"
+            className="px-3 text-[#FFFFFF] text-base py-2 lg:w-64 w-48 focus:outline-none"
           />
           </div>
         </div>
-
-        <table className="w-full border-collapse text-left mb-12 overflow-x-scroll no-scrollbar">
+<div className="overflow-x-scroll no-scrollbar">
+        <table className="w-full text-nowrap border-collapse text-left mb-12 overflow-x-scroll no-scrollbar">
           <thead className="xl:px-4 px-2">
-            <tr className="bg-[#B6163A26] px-4 text-sm text-semibold text-[#000000]">
+            <tr className="bg-[#B6163A26] px-4 text-sm text-semibold text-[#000000] overflow-x-scroll no-scrollbar">
               <th className="lg:px-8 py-4 px-2">SL</th>
               <th className="xl:p-4  py-4 px-2">NAME</th>
               <th className="xl:px-3 px-2 py-4">SERVICE</th>
@@ -87,6 +87,7 @@ export default function FinanceReport() {
             ))}
           </tbody>
         </table>
+        </div>
       </div>
     </div>
   );
